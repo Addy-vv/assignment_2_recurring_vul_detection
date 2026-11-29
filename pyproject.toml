@@ -1,0 +1,8 @@
+[project]
+name = "assignment-2-recurring-vul-detection"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+]
