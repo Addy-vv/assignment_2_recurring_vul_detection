@@ -1,0 +1,20 @@
+cluster,size,cves,main_pattern,example_before,example_after
+0,36,31,ADJACENT_LOOPS,<!\[CDATA\[([^\]]+|\][^\]]|\]\][^>])*\]\]>,<!\[CDATA\[[\s\S]*?\]\]>
+1,16,8,NOT_DETECTED,\.m?js$,
+7,8,8,ADJACENT_LOOPS,\s*\n\s*,
+6,7,3,NOT_DETECTED,(?:^,
+2,5,4,UNANCHORED_LOOP, +$,
+8,4,3,UNANCHORED_LOOP,<!--[\s\S]*?-->,<!--(?:(?!<!--)[\s\S])*?-->
+3,4,3,UNANCHORED_LOOP,[{[].*[}\]]$,[{[].*\/.*[}\]]$
+5,3,2,NOT_DETECTED,,
+18,2,2,UNANCHORED_LOOP,\s*$,^\s+|\s+$
+4,2,2,ADJACENT_LOOPS,^\S+@\S+$,
+10,1,1,QUANTIFIED_ALTERNATION,^(?:\\.|[\w\-\u00c0-\uFFFF])+,^(?:\\.|[\w\-\u00b0-\uFFFF])+
+11,1,1,NOT_DETECTED,([^\\])/,([^\\])/
+12,1,1,NOT_DETECTED,\s+,\s+
+13,1,1,ADJACENT_LOOPS,^((?:\d+)?\.?\d+) *(milliseconds?|msecs?|ms|seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|years?|yrs?|y)?$,
+14,1,1,NOT_DETECTED,^\s([a-zA-z0-0]+)[ \t]([,
+15,1,1,NOT_DETECTED,[.*+?^${}()|[\]\\],[.*+?^${}()|[\]\\]
+16,1,1,UNANCHORED_LOOP,{([\s\S]+?)},{([^{]+?)}
+17,1,1,NESTED_QUANTIFIER,^(.+\.)*localhost$,
+9,1,1,NESTED_QUANTIFIER,{.*(\|.*)+},\{[^}]*\|*[^}]*\}

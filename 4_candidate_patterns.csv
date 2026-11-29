@@ -1,0 +1,6 @@
+pattern,records,cves,repos,common_fix,examples,recurring
+ADJACENT_LOOPS,30,27,26,regex rewritten,^((?:\d+)?\.?\d+) *(milliseconds?|msecs?|ms|seconds?|secs?|s|minutes?|mins?|m|hours?|hrs?|h|days?|d|years?|yrs?|y)?$ | \s*\n\s* | ^\S+@\S+$,True
+UNANCHORED_LOOP,21,18,18,regex rewritten,",\s*< | \s*$ | {([\s\S]+?)}",True
+NOT_DETECTED,35,16,13,other,"^(?:([a-z0-9+.-]+:\/\/)((?:(?:[a-z0-9-._~!$&'()*+,;=:]|%[0-9A-F]{2})*)@)?((?:[a-z0-9-._~!$&'()*+,;=]|%[0-9A-F]{2})*)(:(?:\d*))?(\/(?:[a-z0-9-._~!$&'()*+,;=:@\/]|%[0-9A-F]{2})*)?|([a-z0-9+.-]+:)(\/?(?:[a-z0-9-._~!$&'()*+,;=:@]|%[0-9A-F]{2})+(?:[a-z0-9-._~!$&'()*+,;=:@\/]|%[0-9A-F]{2})*)?)(\?(?:[a-z0-9-._~!$&'()*+,;=:\/?@]|%[0-9A-F]{2})*)?(#(?:[a-z0-9-._~!$&'()*+,;=:\/?@]|%[0-9A-F]{2})*)?$ | ^\s*-?(\d*\.?\d+|\d+\.?\d*)(e[-+]?\d+)?\s*$ | (?:^",True
+NESTED_QUANTIFIER,9,9,9,regex rewritten,<!\[CDATA\[([^\]]+|\][^\]]|\]\][^>])*\]\]> | {.*(\|.*)+} | <!--([^-]+|[-][^-]+)*-->,True
+QUANTIFIED_ALTERNATION,1,1,1,regex rewritten,^(?:\\.|[\w\-\u00c0-\uFFFF])+,False
