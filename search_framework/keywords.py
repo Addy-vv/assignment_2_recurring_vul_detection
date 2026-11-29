@@ -1,21 +1,9 @@
 PATTERNS = {
-    "ADJACENT_LOOPS": [
-        r"\S+@\S+",
-        r"\s*,\s*",
-        r"\s*\n\s*",
-        r"\d*\.?\d+",
-    ],
-    "UNANCHORED_LOOP": [
-        r"\s+$",
-        r"\s*$",
-        r"[\s\S]+?",
-    ],
-    "NESTED_QUANTIFIER": [
-        r"(a+)+",
-        r"([^)]+)+",
-        r"(.*)*",
-        r"(.+)+",
-    ],
+    "ADJACENT_LOOPS": ['"\\S+@\\S+"', '"\\s*,\\s*"', '"\\s*\\n\\s*"'],
+    "UNANCHORED_LOOP": ['"\\s+$"', '"\\s*$"', '"[\\s\\S]+?"'],
+    "NESTED_QUANTIFIER": ['"(a+)+"', '"([^)]+)+"', '"(.*)*"', '"(.+)+"'],
 }
 
+LANGUAGE = "javascript"
+LIMIT = 100  # pilot
 LANGUAGE = "javascript"
