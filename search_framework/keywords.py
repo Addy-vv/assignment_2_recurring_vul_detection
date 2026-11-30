@@ -4,6 +4,21 @@ PATTERNS = {
     "NESTED_QUANTIFIER": ['"(a+)+"', '"([^)]+)+"', '"(.*)*"', '"(.+)+"'],
 }
 
+SKIP = ["/build/", "/dist/", "/node_modules/", ".min.js", "css-vars.js",
+        "/vendor/", "/bower_components/",
+        "jony5/CRNRSTN",
+        "JonathanJihwanKim/pbip-documenter"]
+
+GOLD_KEYWORDS = [
+    "CDATA",
+    "milliseconds",
+    "rgba?",
+    "semver",
+    "sourceMappingURL",
+    "doctype svg",
+    "localhost",
+]
+
 LANGUAGE = "javascript"
-LIMIT = 100  # pilot
+LIMIT = 1000
 LANGUAGE = "javascript"
