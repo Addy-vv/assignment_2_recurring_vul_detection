@@ -21,4 +21,3 @@ GOLD_KEYWORDS = [
 
 LANGUAGE = "javascript"
 LIMIT = 1000
-LANGUAGE = "javascript"

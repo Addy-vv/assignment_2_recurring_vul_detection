@@ -1,5 +1,5 @@
 import json, subprocess, time, hashlib, os
-from keywords import PATTERNS, GOLD_KEYWORDS, LANGUAGE
+from keywords import PATTERNS, GOLD_KEYWORDS, LANGUAGE, LIMIT
 OUT = "results"
 os.makedirs(OUT, exist_ok=True)
 
@@ -7,7 +7,7 @@ os.makedirs(OUT, exist_ok=True)
 def qhash(q):
     return hashlib.sha1(q.encode()).hexdigest()[:10]
 
-def search(query, limit=100):
+def search(query, limit= LIMIT):
     path = os.path.join(OUT, qhash(query) + ".json")
     if os.path.exists(path):
         return path
@@ -32,7 +32,7 @@ if __name__ == "__main__":
 
     for kw in GOLD_KEYWORDS:
         query = f'"{kw}"'
-        path = search(query)
+        path = search(query, limit=LIMIT)
         if path:
             n = len(json.load(open(path)))
             print(f"{'GOLD':20s} {query:20s} -> {n} hits")
