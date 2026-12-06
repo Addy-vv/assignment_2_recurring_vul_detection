@@ -4,9 +4,6 @@ PATTERNS = {
     "NESTED_QUANTIFIER": ['"(a+)+"', '"([^)]+)+"', '"(.*)*"', '"(.+)+"'],
 }
 
-# secondary keywords to expand search... similar to paper
-SECONDARY = ["trim", "replace", "match", "exec", "RegExp", "split", "parse", "validate"]
-
 SKIP = ["/build/", "/dist/", "/node_modules/", ".min.js", "css-vars.js",
         "/vendor/", "/bower_components/",
         "jony5/CRNRSTN",

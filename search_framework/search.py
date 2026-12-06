@@ -1,5 +1,5 @@
 import json, subprocess, time, hashlib, os
-from keywords import PATTERNS, GOLD_KEYWORDS, LANGUAGE, LIMIT, SECONDARY
+from keywords import PATTERNS, GOLD_KEYWORDS, LANGUAGE, LIMIT
 OUT = "results"
 os.makedirs(OUT, exist_ok=True)
 
@@ -31,11 +31,6 @@ if __name__ == "__main__":
     for pattern, kws in PATTERNS.items():
         for kw in kws:
             queries.append({"pattern": pattern, "query": kw})
-
-    for pattern, kws in PATTERNS.items():
-        for kw in kws:
-            for sec in SECONDARY:
-                queries.append({"pattern": pattern, "query" :f"{kw} {sec}"})
 
     for kw in GOLD_KEYWORDS:
         queries.append({"pattern": "GOLD", "query": f'"{kw}"'})
