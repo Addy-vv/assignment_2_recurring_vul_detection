@@ -6,11 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
-# logs for search
-*.log
+
+
 results/
-results_pilot
-results_v1
+
 
 # Distribution / packaging
 .Python
